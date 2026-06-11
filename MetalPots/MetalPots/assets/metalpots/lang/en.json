@@ -23,6 +23,8 @@
   "dirtymetalpottemplate": "Residue-covered {0} metal pot",
   "cookedmetalpottemplate": "{0} metal pot of cooked food",
   "metalcrocktemplate": "{0} metal can",
+  "metalpots:block-handbooktitle-metalcrock": "Using",
+  "metalpots:block-handbooktext-metalcrock": "<a href=\"handbooksearch://metal can\">Cans</a> can hold up to 8 portions which can be removed or added by placing them on the ground, and then clicking on them with another container. Additionally, when on the ground cans can be sealed by clicking on them with <a href=\"handbook://item-solderingiron\">soldering iron</a>. Both of these actions can also be done when the crock is on a shelf or within the inventory management screen.",
 
   "metal-copper": "Copper",
   "metal-brass": "Brass",

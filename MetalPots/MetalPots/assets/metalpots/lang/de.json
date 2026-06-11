@@ -23,6 +23,8 @@
   "dirtymetalpottemplate": "{0} Metalltopf mit Rückständen",
   "cookedmetalpottemplate": "{0} Metalltopf mit gekochten Speisen",
   "metalcrocktemplate": "{0} Metall Dose",
+  "metalpots:block-handbooktitle-metalcrock": "Nutzung",
+  "metalpots:block-handbooktext-metalcrock": "Bis zu 8 Portionen können in <a href=\"handbooksearch://metal can\">Dosen</a> gegeben oder aus diesen entnommen werden, indem sie mit einem anderen Behältniss angeklickt werden. Dosen können auch durch Anklicken mit <a href=\"handbook://item-solderingiron\">Lötkolben<\/a> abgedichtet werden. Beide Aktionen können auch durchgeführt werden, wenn die Dose auf einem Regal oder im Inventarbildschirm ist.",
 
   "metal-copper": "Kupfer",
   "metal-brass": "Messing",

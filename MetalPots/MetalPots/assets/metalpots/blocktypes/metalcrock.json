@@ -108,6 +108,14 @@
       },
       "scale": 0.6
     },
+    "handbook": {
+      "extraSections": [
+        {
+          "title": "metalpots:block-handbooktitle-metalcrock",
+          "text": "metalpots:block-handbooktext-metalcrock"
+        }
+      ]
+    },
     "tongOpening": "wide",
     "onTongTransform": {
       "translation": {

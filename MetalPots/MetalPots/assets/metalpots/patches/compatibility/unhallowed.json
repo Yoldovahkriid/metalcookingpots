@@ -1,14 +1,18 @@
 [
-    {
-        "file": "metalpots:blocktypes/metalcrock.json",
-        "op": "replace",
-        "path": "/maxStackSizeByType/*",
-        "value": 8,
-        "side": "server",
-        "dependsOn": [
-            {
-                "modid": "unhallowedpatches"
-            }
-        ]
+  {
+    "file": "metalpots:blocktypes/metalcrock.json",
+    "op": "replace",
+    "path": "/maxStackSizeByType/*",
+    "value": 8,
+    "side": "server",
+    "dependsOn": [
+      {
+        "modid": "unhallowedpatches"
+      }
+    ],
+    "condition": {
+      "when": "enableMetalCans",
+      "isValue": "true"
     }
+  }
 ]

@@ -7,7 +7,11 @@
     "value": [
       "metalpots:metalcrock-*"
     ],
-    "dependsOn": [ { "modid": "foodshelves" } ]
+    "dependsOn": [ { "modid": "foodshelves" } ],
+    "condition": {
+      "when": "enableMetalCans",
+      "isValue": "true"
+    }
   },
   {
     "file": "foodshelves:config/transformations/general/holderuniversal.json",
@@ -21,7 +25,11 @@
       },
       "scale": 0.5
     },
-    "dependsOn": [ { "modid": "foodshelves" } ]
+    "dependsOn": [ { "modid": "foodshelves" } ],
+    "condition": {
+      "when": "enableMetalCans",
+      "isValue": "true"
+    }
   },
   {
     "file": "foodshelves:config/restrictions/general/holderuniversal.json",
@@ -31,7 +39,11 @@
     "value": [
       "metalpots:metalpot-*"
     ],
-    "dependsOn": [ { "modid": "foodshelves" } ]
+    "dependsOn": [ { "modid": "foodshelves" } ],
+    "condition": {
+      "when": "enableMetalPots",
+      "isValue": "true"
+    }
   },
   {
     "file": "foodshelves:config/transformations/general/holderuniversal.json",
@@ -50,6 +62,47 @@
       },
       "scale": 1.0
     },
-    "dependsOn": [ { "modid": "foodshelves" } ]
+    "dependsOn": [ { "modid": "foodshelves" } ],
+    "condition": {
+      "when": "enableMetalPots",
+      "isValue": "true"
+    }
+  },
+  {
+    "file": "foodshelves:config/restrictions/general/holderuniversal.json",
+    "op": "addmerge",
+    "path": "/CollectibleCodes",
+    "side": "Server",
+    "value": [
+      "metalpots:dirtymetalpot-*"
+    ],
+    "dependsOn": [ { "modid": "foodshelves" } ],
+    "condition": {
+      "when": "enableMetalPots",
+      "isValue": "true"
+    }
+  },
+  {
+    "file": "foodshelves:config/transformations/general/holderuniversal.json",
+    "op": "addmerge",
+    "path": "/metalpots:dirtymetalpot-*",
+    "value": {
+      "origin": {
+        "x": 0.5,
+        "y": 0,
+        "z": 0.5
+      },
+      "translation": {
+        "x": 0.15625,
+        "y": 0,
+        "z": 0.125
+      },
+      "scale": 1.0
+    },
+    "dependsOn": [ { "modid": "foodshelves" } ],
+    "condition": {
+      "when": "enableMetalPots",
+      "isValue": "true"
+    }
   }
 ]

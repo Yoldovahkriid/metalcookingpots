@@ -1,42 +1,62 @@
 [
-    {
-        "file": "metalpots:recipes/barrel/soapandlye.json",
-        "op": "replace",
-        "path": "/0/enabled",
-        "side": "server",
-        "value": true,
-        "dependsOn": [ { "modid": "soapandlye" } ]
-    },
-    {
-        "file": "metalpots:recipes/barrel/soapandlye.json",
-        "op": "replace",
-        "path": "/1/enabled",
-        "side": "server",
-        "value": true,
-        "dependsOn": [ { "modid": "soapandlye" } ]
-    },
-    {
-        "file": "metalpots:recipes/barrel/soapandlye.json",
-        "op": "replace",
-        "path": "/2/enabled",
-        "side": "server",
-        "value": true,
-        "dependsOn": [ { "modid": "soapandlye" } ]
-    },
-    {
-        "file": "metalpots:recipes/barrel/soapandlye.json",
-        "op": "replace",
-        "path": "/3/enabled",
-        "side": "server",
-        "value": true,
-        "dependsOn": [ { "modid": "soapandlye" } ]
-    },
-    {
-        "file": "metalpots:recipes/barrel/soapandlye.json",
-        "op": "replace",
-        "path": "/4/enabled",
-        "side": "server",
-        "value": true,
-        "dependsOn": [ { "modid": "soapandlye" } ]
+  {
+    "file": "metalpots:recipes/barrel/soapandlye.json",
+    "op": "replace",
+    "path": "/0/enabled",
+    "side": "server",
+    "value": true,
+    "dependsOn": [ { "modid": "soapandlye" } ],
+    "condition": {
+      "when": "enableMetalPots",
+      "isValue": "true"
     }
+  },
+  {
+    "file": "metalpots:recipes/barrel/soapandlye.json",
+    "op": "replace",
+    "path": "/1/enabled",
+    "side": "server",
+    "value": true,
+    "dependsOn": [ { "modid": "soapandlye" } ],
+    "condition": {
+      "when": "enableMetalPots",
+      "isValue": "true"
+    }
+  },
+  {
+    "file": "metalpots:recipes/barrel/soapandlye.json",
+    "op": "replace",
+    "path": "/2/enabled",
+    "side": "server",
+    "value": true,
+    "dependsOn": [ { "modid": "soapandlye" } ],
+    "condition": {
+      "when": "enableMetalPots",
+      "isValue": "true"
+    }
+  },
+  {
+    "file": "metalpots:recipes/barrel/soapandlye.json",
+    "op": "replace",
+    "path": "/3/enabled",
+    "side": "server",
+    "value": true,
+    "dependsOn": [ { "modid": "soapandlye" } ],
+    "condition": {
+      "when": "enableMetalPots",
+      "isValue": "true"
+    }
+  },
+  {
+    "file": "metalpots:recipes/barrel/soapandlye.json",
+    "op": "replace",
+    "path": "/4/enabled",
+    "side": "server",
+    "value": true,
+    "dependsOn": [ { "modid": "soapandlye" } ],
+    "condition": {
+      "when": "enableMetalPots",
+      "isValue": "true"
+    }
+  }
 ]

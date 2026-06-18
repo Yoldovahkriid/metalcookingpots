@@ -1,35 +1,35 @@
 [
     {
         "enabled": false,
-        "code": "cleanpot",
+        "code": "cleanpotlye",
+        "sealHours": 12,
+        "ingredients": [
+          {
+            "type": "item",
+            "code": "soapandlyecontinued:lyeportion",
+            "litres": 10,
+            "consumeLitres": 10
+          },
+            {
+                "type": "block",
+                "code": "metalpots:dirtymetalpot-*-empty",
+                "name": "metal"
+            }
+        ],
+        "output": {
+            "type": "block",
+            "code": "metalpots:metalpot-{metal}-empty",
+            "quantity": 1
+        }
+    },
+    {
+        "enabled": false,
+        "code": "cleanpotlyesoap",
         "sealHours": 12,
         "ingredients": [
             {
                 "type": "item",
                 "code": "soapandlyecontinued:soapportion-lye",
-                "litres": 10,
-                "consumeLitres": 10
-            },
-            {
-                "type": "block",
-                "code": "metalpots:dirtymetalpot-*-empty",
-                "name": "metal"
-            }
-        ],
-        "output": {
-            "type": "block",
-            "code": "metalpots:metalpot-{metal}-empty",
-            "quantity": 1
-        }
-    },
-    {
-        "enabled": false,
-        "code": "cleanpotchamomile",
-        "sealHours": 12,
-        "ingredients": [
-            {
-                "type": "item",
-                "code": "soapandlyecontinued:soapportion-chamomile",
                 "litres": 5,
                 "consumeLitres": 5
             },
@@ -47,58 +47,12 @@
     },
     {
         "enabled": false,
-        "code": "cleanpothoney",
+        "code": "cleanpothoneysoap",
         "sealHours": 12,
         "ingredients": [
             {
                 "type": "item",
                 "code": "soapandlyecontinued:soapportion-honey",
-                "litres": 5,
-                "consumeLitres": 5
-            },
-            {
-                "type": "block",
-                "code": "metalpots:dirtymetalpot-*-empty",
-                "name": "metal"
-            }
-        ],
-        "output": {
-            "type": "block",
-            "code": "metalpots:metalpot-{metal}-empty",
-            "quantity": 1
-        }
-    },
-    {
-        "enabled": false,
-        "code": "cleanpothibiscus",
-        "sealHours": 12,
-        "ingredients": [
-            {
-                "type": "item",
-                "code": "soapandlyecontinued:soapportion-hibiscus",
-                "litres": 5,
-                "consumeLitres": 5
-            },
-            {
-                "type": "block",
-                "code": "metalpots:dirtymetalpot-*-empty",
-                "name": "metal"
-            }
-        ],
-        "output": {
-            "type": "block",
-            "code": "metalpots:metalpot-{metal}-empty",
-            "quantity": 1
-        }
-    },
-    {
-        "enabled": false,
-        "code": "cleanpotlavender",
-        "sealHours": 12,
-        "ingredients": [
-            {
-                "type": "item",
-                "code": "soapandlyecontinued:soapportion-lavender",
                 "litres": 5,
                 "consumeLitres": 5
             },

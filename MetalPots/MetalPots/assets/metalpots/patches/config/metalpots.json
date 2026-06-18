@@ -1,0 +1,112 @@
+[
+  {
+    "file": "metalpots:blocktypes/metalpot",
+    "op": "addmerge",
+    "path": "/enabled",
+    "side": "server",
+    "value": false,
+    "condition": {
+      "when": "enableMetalPots",
+      "isValue": "false"
+    }
+  },
+  {
+    "file": "metalpots:blocktypes/dirtymetalpot",
+    "op": "addmerge",
+    "path": "/enabled",
+    "side": "server",
+    "value": false,
+    "condition": {
+      "when": "enableMetalPots",
+      "isValue": "false"
+    }
+  },
+  {
+    "file": "metalpots:itemtypes/metalpotbottom",
+    "op": "addmerge",
+    "path": "/enabled",
+    "side": "server",
+    "value": false,
+    "condition": {
+      "when": "enableMetalPots",
+      "isValue": "false"
+    }
+  },
+  {
+    "file": "metalpots:itemtypes/metalpottop",
+    "op": "addmerge",
+    "path": "/enabled",
+    "side": "server",
+    "value": false,
+    "condition": {
+      "when": "enableMetalPots",
+      "isValue": "false"
+    }
+  },
+  {
+    "file": "metalpots:itemtypes/steelwool",
+    "op": "addmerge",
+    "path": "/enabled",
+    "side": "server",
+    "value": false,
+    "condition": {
+      "when": "enableMetalPots",
+      "isValue": "false"
+    }
+  },
+  {
+    "file": "metalpots:recipes/grid/metalpot",
+    "op": "addmerge",
+    "path": "/enabled",
+    "side": "server",
+    "value": false,
+    "condition": {
+      "when": "enableMetalPots",
+      "isValue": "false"
+    }
+  },
+  {
+    "file": "metalpots:recipes/grid/potcleaning",
+    "op": "addmerge",
+    "path": "/enabled",
+    "side": "server",
+    "value": false,
+    "condition": {
+      "when": "enableMetalPots",
+      "isValue": "false"
+    }
+  },
+  {
+    "file": "metalpots:recipes/grid/steelwool",
+    "op": "addmerge",
+    "path": "/enabled",
+    "side": "server",
+    "value": false,
+    "condition": {
+      "when": "enableMetalPots",
+      "isValue": "false"
+    }
+  },
+  {
+    "file": "metalpots:recipes/smithing/metalpotbottom",
+    "op": "addmerge",
+    "path": "/enabled",
+    "side": "server",
+    "value": false,
+    "condition": {
+      "when": "enableMetalPots",
+      "isValue": "false"
+    }
+  },
+  {
+    "file": "metalpots:recipes/smithing/metalpottop",
+    "op": "addmerge",
+    "path": "/enabled",
+    "side": "server",
+    "value": false,
+    "condition": {
+      "when": "enableMetalPots",
+      "isValue": "false"
+    }
+  }
+]

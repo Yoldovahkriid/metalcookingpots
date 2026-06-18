@@ -1,0 +1,46 @@
+[
+  {
+    "file": "metalpots:blocktypes/metalcrock",
+    "op": "addmerge",
+    "path": "/enabled",
+    "side": "server",
+    "value": false,
+    "condition": {
+      "when": "enableMetalCans",
+      "isValue": "false"
+    }
+  },
+  {
+    "file": "metalpots:blocktypes/crockmold",
+    "op": "addmerge",
+    "path": "/enabled",
+    "side": "server",
+    "value": false,
+    "condition": {
+      "when": "enableMetalCans",
+      "isValue": "false"
+    }
+  },
+  {
+    "file": "metalpots:recipes/smithing/metalcrock",
+    "op": "addmerge",
+    "path": "/enabled",
+    "side": "server",
+    "value": false,
+    "condition": {
+      "when": "enableMetalCans",
+      "isValue": "false"
+    }
+  },
+  {
+    "file": "metalpots:recipes/clayforming/crockmold",
+    "op": "addmerge",
+    "path": "/enabled",
+    "side": "server",
+    "value": false,
+    "condition": {
+      "when": "enableMetalCans",
+      "isValue": "false"
+    }
+  }
+]
